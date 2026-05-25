@@ -1,0 +1,1096 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Phoenix Travels - Premium self-drive & chauffeur car rental service in Gandhinagar, Gujarat. Book BMW, Audi, Thar & Fortuner in comfort and style.">
+  <meta name="keywords" content="luxury car rental Gandhinagar, premium car hire Ahmedabad, self drive luxury cars, wedding car rental Gujarat, corporate travel Gandhinagar">
+  <meta name="author" content="Phoenix Travels">
+  <title>Phoenix Travels | Luxury Car Rental Gandhinagar</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Outfit:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- GSAP for Smooth Animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js" defer></script>
+  
+  <!-- Local JS Script -->
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Global SVG definitions for gradients and effects -->
+  <svg style="display: none;" aria-hidden="true">
+    <defs>
+      <linearGradient id="gold-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#E5C158" />
+        <stop offset="50%" stop-color="#D4AF37" />
+        <stop offset="100%" stop-color="#8C7853" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <!-- Premium Preloader -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        <img src="images/logo.png?v=2" alt="Phoenix Travels Logo" class="preloader-logo-img" id="preloader-logo-img">
+        <div class="preloader-logo-text">
+          <span class="logo-gold">PHOENIX</span><span class="logo-white">TRAVELS</span>
+        </div>
+      </div>
+      <div class="preloader-line-container">
+        <div class="preloader-line"></div>
+      </div>
+      <p class="preloader-text">D e s t i n a t i o n :   L u x u r y</p>
+    </div>
+  </div>
+
+  <!-- Animating Floating Logo Overlay -->
+  <div id="animating-logo-container" class="animating-logo-container">
+    <img src="images/logo.png?v=2" alt="Phoenix Travels Logo" class="animating-logo-img">
+  </div>
+
+  <!-- Scroll Progress Indicator -->
+  <div id="scroll-progress" class="scroll-progress-bar"></div>
+
+  <!-- Sticky Header Navigation -->
+  <header id="header" class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo-link" id="logo-nav">
+        <img src="images/logo.png?v=2" alt="Phoenix Travels Logo" class="logo-img" id="nav-logo-placeholder">
+        <div class="logo-text">
+          <span class="logo-main">PHOENIX</span>
+          <span class="logo-sub">TRAVELS</span>
+        </div>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="desktop-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="#hero" class="nav-link active" id="nav-home-btn">Home</a></li>
+          <li><a href="#fleet" class="nav-link" id="nav-fleet-btn">Fleet</a></li>
+          <li><a href="#pricing" class="nav-link" id="nav-pricing-btn">Pricing</a></li>
+          <li><a href="#services" class="nav-link" id="nav-services-btn">Services</a></li>
+          <li><a href="#about" class="nav-link" id="nav-about-btn">About Us</a></li>
+          <li><a href="#contact" class="nav-link" id="nav-contact-btn">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-nav" id="header-cta-btn">Book Now</a>
+        <!-- Mobile Menu Trigger -->
+        <button class="hamburger-menu" id="hamburger-menu-btn" aria-label="Toggle Navigation Menu">
+          <span class="bar bar-top"></span>
+          <span class="bar bar-mid"></span>
+          <span class="bar bar-bot"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Fullscreen Navigation Overlay -->
+  <div class="mobile-nav-overlay" id="mobile-nav-overlay">
+    <div class="mobile-nav-container">
+      <ul class="mobile-nav-list">
+        <li><a href="#hero" class="mobile-nav-link" id="mob-nav-home">Home</a></li>
+        <li><a href="#fleet" class="mobile-nav-link" id="mob-nav-fleet">Fleet</a></li>
+        <li><a href="#pricing" class="mobile-nav-link" id="mob-nav-pricing">Pricing</a></li>
+        <li><a href="#services" class="mobile-nav-link" id="mob-nav-services">Services</a></li>
+        <li><a href="#about" class="mobile-nav-link" id="mob-nav-about">About Us</a></li>
+        <li><a href="#contact" class="mobile-nav-link" id="mob-nav-contact">Contact</a></li>
+      </ul>
+      <div class="mobile-nav-footer">
+        <a href="tel:+916354243498" class="mobile-nav-phone">+91 63542 43498</a>
+        <p class="mobile-nav-loc">Gandhinagar, Gujarat</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Scroll Container -->
+  <main class="scroll-container">
+
+    <!-- Section 1: Hero Section (Fullscreen Parallax) -->
+    <section id="hero" class="hero-section">
+      <div class="hero-bg-wrapper">
+        <div class="hero-bg" style="background-image: url('images/hero_car.png');"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-light-bloom"></div>
+      </div>
+      <div class="hero-content container">
+        <div class="hero-logo-wrapper animate-reveal" id="hero-logo-wrapper">
+          <div class="hero-logo-placeholder" id="hero-logo-placeholder"></div>
+        </div>
+        <div class="hero-tag animate-reveal" id="hero-tag">
+          <span class="tag-line"></span>
+          <span class="tag-text">DRIVE IN COMFORT & STYLE</span>
+        </div>
+        <h1 class="hero-title animate-reveal" id="hero-title">
+          Drive in Comfort &amp; Style
+        </h1>
+        <p class="hero-subtitle animate-reveal" id="hero-subtitle">
+          Premium self-drive and chauffeur services designed for comfort, luxury, and absolute reliability in Gandhinagar.
+        </p>
+        <div class="hero-buttons animate-reveal" id="hero-btns">
+          <a href="#contact" class="btn btn-primary ripple-btn" id="hero-primary-cta">Book Your Ride</a>
+          <a href="#fleet" class="btn btn-secondary" id="hero-secondary-cta">Explore Fleet</a>
+        </div>
+      </div>
+      <div class="scroll-indicator-wrapper">
+        <span class="scroll-label">Scroll to Explore</span>
+        <div class="scroll-mouse">
+          <div class="scroll-wheel"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Fleet Section -->
+    <section id="fleet" class="fleet-section">
+      <div class="container">
+        <div class="section-header animate-reveal-scroll">
+          <span class="section-tag">ELITE SELECTION</span>
+          <h2 class="section-title">The Phoenix Fleet</h2>
+          <p class="section-subtitle">Meticulously maintained luxury vehicles tailored for weddings, corporate executives, and premium self-drives.</p>
+        </div>
+
+        <!-- Fleet Grid / Carousel Container -->
+        <div class="fleet-carousel-wrapper">
+          <!-- Mobile indicators -->
+          <div class="carousel-nav-arrows">
+            <button class="carousel-arrow prev" id="fleet-prev" aria-label="Previous Vehicle">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M15 19l-7-7 7-7" /></svg>
+            </button>
+            <button class="carousel-arrow next" id="fleet-next" aria-label="Next Vehicle">
+              <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M9 5l7 7-7 7" /></svg>
+            </button>
+          </div>
+
+          <div class="fleet-grid" id="fleet-grid-list">
+            
+            <!-- Tata Harrier -->
+            <article class="fleet-card tilt-card animate-reveal-scroll" id="card-harrier">
+              <div class="card-img-wrapper">
+                <div class="card-carousel">
+                  <div class="carousel-slide active">
+                    <img src="images/tata_harrier.png" alt="Tata Harrier Premium SUV - Default Image" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/harrier 1.png" alt="Tata Harrier Premium SUV - Image 1" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/harrier 2.png" alt="Tata Harrier Premium SUV - Image 2" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/harrier 3.png" alt="Tata Harrier Premium SUV - Image 3" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/harrier 4.png" alt="Tata Harrier Premium SUV - Image 4" class="fleet-img" loading="lazy">
+                  </div>
+                </div>
+                <button class="carousel-arrow prev-arrow" aria-label="Previous image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="carousel-arrow next-arrow" aria-label="Next image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="card-carousel-indicators">
+                  <span class="card-carousel-dot active"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                </div>
+                <div class="card-reflection"></div>
+                <div class="card-category">Premium SUV</div>
+              </div>
+              <div class="card-info">
+                <h3 class="vehicle-name">Tata Harrier</h3>
+                <div class="vehicle-specs">
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <span>Automatic / Manual</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+                    <span>5 Seats</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span>Diesel</span>
+                  </div>
+                </div>
+                <div class="card-footer">
+                  <div class="price-container">
+                    <div class="price-main">
+                      <span class="price-amount">₹4,999</span>
+                      <span class="price-unit">/ day</span>
+                    </div>
+                    <div class="price-badge-row">
+                      <span class="price-badge">✓ Includes 300 KM</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-card reserve-fleet-btn" data-vehicle="Premium SUVs" id="reserve-harrier-btn">Reserve</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mahindra Thar Roxx -->
+            <article class="fleet-card tilt-card animate-reveal-scroll" id="card-thar">
+              <div class="card-img-wrapper">
+                <div class="card-carousel">
+                  <div class="carousel-slide active">
+                    <img src="images/mahindra_thar_roxx.png" alt="Mahindra Thar Roxx Adventure SUV - Default Image" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/roxx 1.png" alt="Mahindra Thar Roxx Adventure SUV - Image 1" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/roxx 2.png" alt="Mahindra Thar Roxx Adventure SUV - Image 2" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/roxx 3.png" alt="Mahindra Thar Roxx Adventure SUV - Image 3" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/roxx 4.png" alt="Mahindra Thar Roxx Adventure SUV - Image 4" class="fleet-img" loading="lazy">
+                  </div>
+                </div>
+                <button class="carousel-arrow prev-arrow" aria-label="Previous image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="carousel-arrow next-arrow" aria-label="Next image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="card-carousel-indicators">
+                  <span class="card-carousel-dot active"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                </div>
+                <div class="card-reflection"></div>
+                <div class="card-category">Adventure SUV</div>
+              </div>
+              <div class="card-info">
+                <h3 class="vehicle-name">Mahindra Thar Roxx</h3>
+                <div class="vehicle-specs">
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <span>Automatic / Manual</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+                    <span>5 Seats</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span>Diesel</span>
+                  </div>
+                </div>
+                <div class="card-footer">
+                  <div class="price-container">
+                    <div class="price-main">
+                      <span class="price-amount">₹5,499</span>
+                      <span class="price-unit">/ day</span>
+                    </div>
+                    <div class="price-badge-row">
+                      <span class="price-badge">✓ Includes 300 KM</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-card reserve-fleet-btn" data-vehicle="Premium SUVs" id="reserve-thar-roxx-btn">Reserve</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Mercedes C-Class -->
+            <article class="fleet-card tilt-card animate-reveal-scroll" id="card-mercedes">
+              <div class="card-img-wrapper">
+                <div class="card-carousel">
+                  <div class="carousel-slide active">
+                    <img src="images/mercedes_c_class.png" alt="Mercedes C-Class Luxury Sedan - Default Image" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/c class 1.png" alt="Mercedes C-Class Luxury Sedan - Image 1" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/c class 2.png" alt="Mercedes C-Class Luxury Sedan - Image 2" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/c class 3.png" alt="Mercedes C-Class Luxury Sedan - Image 3" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/c class 4.png" alt="Mercedes C-Class Luxury Sedan - Image 4" class="fleet-img" loading="lazy">
+                  </div>
+                </div>
+                <button class="carousel-arrow prev-arrow" aria-label="Previous image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="carousel-arrow next-arrow" aria-label="Next image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="card-carousel-indicators">
+                  <span class="card-carousel-dot active"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                </div>
+                <div class="card-reflection"></div>
+                <div class="card-category">Luxury Sedan</div>
+              </div>
+              <div class="card-info">
+                <h3 class="vehicle-name">Mercedes C-Class</h3>
+                <div class="vehicle-specs">
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <span>Automatic</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+                    <span>5 Seats</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span>Petrol</span>
+                  </div>
+                </div>
+                <div class="card-footer">
+                  <div class="price-container">
+                    <div class="price-main">
+                      <span class="price-amount">₹20,000</span>
+                      <span class="price-unit">/ day</span>
+                    </div>
+                    <div class="price-badge-row">
+                      <span class="price-badge">✓ Includes 300 KM</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-card reserve-fleet-btn" data-vehicle="Premium Sedans" id="reserve-mercedes-btn">Reserve</button>
+                </div>
+              </div>
+            </article>
+
+            <!-- BMW 5 Series -->
+            <article class="fleet-card tilt-card animate-reveal-scroll" id="card-bmw">
+              <div class="card-img-wrapper">
+                <div class="card-carousel">
+                  <div class="carousel-slide active">
+                    <img src="images/bmw_5_series.png" alt="BMW 5 Series Premium Sedan - Default Image" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/bmw 1.png" alt="BMW 5 Series Premium Sedan - Image 1" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/bmw 2.png" alt="BMW 5 Series Premium Sedan - Image 2" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/bmw 3.png" alt="BMW 5 Series Premium Sedan - Image 3" class="fleet-img" loading="lazy">
+                  </div>
+                  <div class="carousel-slide">
+                    <img src="images/carousel/bmw 4.png" alt="BMW 5 Series Premium Sedan - Image 4" class="fleet-img" loading="lazy">
+                  </div>
+                </div>
+                <button class="carousel-arrow prev-arrow" aria-label="Previous image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+                </button>
+                <button class="carousel-arrow next-arrow" aria-label="Next image">
+                  <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+                </button>
+                <div class="card-carousel-indicators">
+                  <span class="card-carousel-dot active"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                  <span class="card-carousel-dot"></span>
+                </div>
+                <div class="card-reflection"></div>
+                <div class="card-category">Premium Sedan</div>
+              </div>
+              <div class="card-info">
+                <h3 class="vehicle-name">BMW 5 Series</h3>
+                <div class="vehicle-specs">
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+                    <span>Automatic</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg>
+                    <span>5 Seats</span>
+                  </div>
+                  <div class="spec-item">
+                    <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                    <span>Diesel / Petrol</span>
+                  </div>
+                </div>
+                <div class="card-footer">
+                  <div class="price-container">
+                    <div class="price-main">
+                      <span class="price-amount">₹20,000</span>
+                      <span class="price-unit">/ day</span>
+                    </div>
+                    <div class="price-badge-row">
+                      <span class="price-badge">✓ Includes 300 KM</span>
+                    </div>
+                  </div>
+                  <button class="btn btn-card reserve-fleet-btn" data-vehicle="Premium Sedans" id="reserve-bmw-btn">Reserve</button>
+                </div>
+              </div>
+            </article>
+
+          </div>
+        </div>
+
+        <div class="carousel-dots-container" id="carousel-dots">
+          <!-- Dynamically populated via JS -->
+        </div>
+
+        <div class="fleet-cta-container">
+          <a href="https://wa.me/916354243498?text=Hello%20Phoenix%20Travels,%20I%20would%20like%20to%20view%20your%20full%20fleet%20catalog." target="_blank" rel="noopener noreferrer" class="btn btn-secondary view-fleet-btn">
+            <span>View Full Fleet</span>
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="btn-arrow">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <div class="fleet-disclaimer">
+          * Daily rental includes up to 300 KM usage. Additional distance charges apply beyond 300 KM/day.
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 3: Pricing Section -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="section-header animate-reveal-scroll">
+          <span class="section-tag">TAILORED RATES</span>
+          <h2 class="section-title">Rental Programs</h2>
+          <p class="section-subtitle">Exquisite transportation rates designed for self-drives, corporate bookings, or specialized event logistics.</p>
+        </div>
+
+        <div class="pricing-grid">
+          
+          <!-- Card 1: Self Drive -->
+          <div class="pricing-card animate-reveal-scroll" id="price-card-self">
+            <div class="price-header">
+              <h3 class="price-title">Self Drive</h3>
+              <p class="price-subtitle">Drive yourself with clean and comfortable cars. Best for daily travel and local trips.</p>
+              <div class="price-value">
+                <span class="price-currency">₹</span>
+                <span class="price-number">5,000</span>
+                <span class="price-period">/ day</span>
+              </div>
+              <div class="price-subtext">Up to 300 KM Included</div>
+            </div>
+            
+            <div class="package-selection-note">Choose Any 1 Car</div>
+            
+            <div class="package-cars-list">
+              <div class="car-chip">Hyundai Verna</div>
+              <div class="car-chip">Mahindra Scorpio</div>
+              <div class="car-chip">Tata Harrier</div>
+              <div class="car-chip">Mahindra Thar / Thar Roxx</div>
+            </div>
+
+            <div class="price-divider"></div>
+            <ul class="price-features">
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Clean & comfortable cars</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Best for daily travel & local trips</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>300 KM usage per day</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>24/7 roadside assistance</span>
+              </li>
+            </ul>
+            <div class="package-fineprint">Extra KM charges apply after 300 KM/day</div>
+            <div class="price-footer" style="margin-top: 24px;">
+              <a href="#contact" class="btn btn-pricing-select select-plan-btn" data-service="Self Drive" id="select-self-drive-btn">Book Now</a>
+            </div>
+          </div>
+
+          <!-- Card 2: With Driver (Featured/Recommended) -->
+          <div class="pricing-card featured animate-reveal-scroll" id="price-card-chauffeur">
+            <div class="featured-badge">RECOMMENDED</div>
+            <div class="price-header">
+              <h3 class="price-title">With Driver</h3>
+              <p class="price-subtitle">Travel comfortably with driver service for family, business and city trips.</p>
+              <div class="price-value">
+                <span class="price-currency">₹</span>
+                <span class="price-number">10,000</span>
+                <span class="price-period">/ 12 hours</span>
+              </div>
+              <div class="price-subtext">Up to 300 KM Included</div>
+            </div>
+            
+            <div class="package-selection-note">Choose Any 1 Car</div>
+            
+            <div class="package-cars-list">
+              <div class="car-chip">Hyundai Verna</div>
+              <div class="car-chip">Mahindra Scorpio</div>
+              <div class="car-chip">Tata Harrier</div>
+              <div class="car-chip">Mahindra Thar / Thar Roxx</div>
+            </div>
+
+            <div class="price-divider"></div>
+            <ul class="price-features">
+              <li>
+                <span class="check-icon">✓</span>
+                <strong style="color: var(--champagne-gold);">Driver Included</strong>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Professional, verified drivers</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Travel stress-free with family</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Best for business & city trips</span>
+              </li>
+            </ul>
+            <div class="package-fineprint">Extra KM charges apply after 300 KM/12 Hours</div>
+            <div class="price-footer" style="margin-top: 24px;">
+              <a href="#contact" class="btn btn-pricing-select select-plan-btn" data-service="Chauffeur Service" id="select-chauffeur-btn">Book Now</a>
+            </div>
+          </div>
+
+          <!-- Card 3: Premium Package -->
+          <div class="pricing-card animate-reveal-scroll" id="price-card-custom">
+            <div class="price-header">
+              <h3 class="price-title">Premium Package</h3>
+              <p class="price-subtitle">Luxury cars for weddings, business events and premium travel.</p>
+              <div class="price-value">
+                <span class="price-prefix">Starting</span>
+                <span class="price-currency">₹</span>
+                <span class="price-number">20,000</span>
+              </div>
+              <div class="price-subtext">Custom timing & travel plans</div>
+            </div>
+            
+            <div class="package-selection-note">Choose Any 1 Luxury Car</div>
+            
+            <div class="package-cars-list">
+              <div class="car-chip">BMW 5 Series</div>
+              <div class="car-chip">Mercedes C-Class</div>
+              <div class="car-chip">Bentley models</div>
+              <div class="car-chip">Other premium luxury cars</div>
+            </div>
+
+            <div class="price-divider"></div>
+            <ul class="price-features">
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Perfect for weddings & VIP travel</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Custom timing & travel plans</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>Elite red-carpet treatment</span>
+              </li>
+              <li>
+                <span class="check-icon">✓</span>
+                <span>24/7 VIP support agent</span>
+              </li>
+            </ul>
+            <div class="package-fineprint">Perfect for weddings, corporate events and VIP travel</div>
+            <div class="price-footer" style="margin-top: 24px;">
+              <a href="#contact" class="btn btn-pricing-select select-plan-btn" data-service="Weddings & Corporate" id="select-custom-btn">Contact Us</a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Services Section -->
+    <section id="services" class="services-section">
+      <div class="container">
+        <div class="section-header animate-reveal-scroll">
+          <span class="section-tag">OUR SERVICES</span>
+          <h2 class="section-title">Bespoke Travel Solutions</h2>
+          <p class="section-subtitle">Crafting premium travel experiences across Gujarat, designed with absolute sophistication.</p>
+        </div>
+
+        <div class="services-grid">
+          
+          <!-- Service 1: Self Drive -->
+          <div class="service-card animate-reveal-scroll" id="srv-self-drive">
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-1)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-1" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="4"></circle>
+                <line x1="12" y1="2" x2="12" y2="8"></line>
+                <line x1="12" y1="16" x2="12" y2="22"></line>
+                <line x1="2" y1="12" x2="8" y2="12"></line>
+                <line x1="16" y1="12" x2="22" y2="12"></line>
+              </svg>
+            </div>
+            <h3 class="service-title">Self Drive Rentals</h3>
+            <p class="service-text">Enjoy absolute freedom behind the wheel of our meticulously maintained premium fleet, driving at your leisure.</p>
+          </div>
+
+          <!-- Service 2: Chauffeur Service -->
+          <div class="service-card animate-reveal-scroll" id="srv-chauffeur">
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-2" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Chauffeur Service</h3>
+            <p class="service-text">Relax and enjoy the ultimate comfort of a chauffeured drive with our highly trained, courteous, and prompt drivers.</p>
+          </div>
+
+          <!-- Service 3: Corporate Mobility -->
+          <div class="service-card animate-reveal-scroll" id="srv-corporate">
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-3)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-3" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+                <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Corporate Mobility</h3>
+            <p class="service-text">Establish seamless corporate travel workflows with our professional invoicing, monthly billing, and VIP client service.</p>
+          </div>
+
+          <!-- Service 4: Wedding Rentals -->
+          <div class="service-card animate-reveal-scroll" id="srv-wedding">
+            <div class="service-icon-wrapper">
+              <!-- Ring/Diamond SVG -->
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-4)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-4" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <circle cx="12" cy="14" r="8"></circle>
+                <path d="M12 2l3 4H9l3-4z"></path>
+              </svg>
+            </div>
+            <h3 class="service-title">Wedding Rentals</h3>
+            <p class="service-text">Create grand entrances on your special day with our elite vehicles, decorated elegantly to fit your theme.</p>
+          </div>
+
+          <!-- Service 5: One-Way Trips -->
+          <div class="service-card animate-reveal-scroll" id="srv-one-way">
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-5)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-5" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <polyline points="9 18 15 12 9 6"></polyline>
+                <line x1="3" y1="12" x2="15" y2="12"></line>
+                <circle cx="20" cy="12" r="2"></circle>
+              </svg>
+            </div>
+            <h3 class="service-title">One-Way Trips</h3>
+            <p class="service-text">Flexible intercity options for one-way journeys between Gandhinagar, Ahmedabad, Vadodara, and beyond.</p>
+          </div>
+
+          <!-- Service 6: Sanitized Clean Cars -->
+          <div class="service-card animate-reveal-scroll" id="srv-clean">
+            <div class="service-icon-wrapper">
+              <svg viewBox="0 0 24 24" width="40" height="40" fill="none" stroke="url(#gold-gradient-6)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <defs>
+                  <linearGradient id="gold-gradient-6" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <stop offset="0%" stop-color="#E5C158" />
+                    <stop offset="50%" stop-color="#D4AF37" />
+                    <stop offset="100%" stop-color="#8C7853" />
+                  </linearGradient>
+                </defs>
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 11 11 13 15 9"></polyline>
+              </svg>
+            </div>
+            <h3 class="service-title">Sanitized Clean Cars</h3>
+            <p class="service-text">Every single vehicle undergoes full structural sanitation and detailing before handing over, ensuring peace of mind.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 5: About Us Section -->
+    <section id="about" class="about-section">
+      <div class="about-bg-overlay"></div>
+      <div class="container">
+        <div class="about-grid">
+          
+          <div class="about-text-column animate-reveal-scroll">
+            <span class="section-tag">ABOUT US</span>
+            <h2 class="section-title">Luxury Mobility, Redefined</h2>
+            <div class="about-divider"></div>
+            <p class="about-body">
+              Phoenix Travels brings comfort, elegance, and reliability together to create a premium travel experience in Gandhinagar. Whether it’s a business trip, a wedding, a weekend drive, or chauffeur-driven comfort, we deliver vehicles maintained to premium standards for every journey.
+            </p>
+            <p class="about-body-secondary">
+              Our vision is to elevate local road travel into a boutique hospitality service. By bridging absolute vehicle hygiene, concierge attention, and modern fleet options, we ensure every mile you traverse feels like a first-class flight.
+            </p>
+            <a href="#contact" class="btn btn-secondary mt-2">Get in Touch</a>
+          </div>
+
+          <div class="about-stats-column animate-reveal-scroll">
+            <div class="stats-grid">
+              
+              <!-- Stat Item 1 -->
+              <div class="stat-card">
+                <div class="stat-glow"></div>
+                <div class="stat-content">
+                  <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="500">0</span>
+                    <span class="stat-plus">+</span>
+                  </div>
+                  <div class="stat-label">Happy Riders</div>
+                </div>
+              </div>
+
+              <!-- Stat Item 2 -->
+              <div class="stat-card">
+                <div class="stat-glow"></div>
+                <div class="stat-content">
+                  <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="4">0</span>
+                    <span class="stat-label-s">Premium Categories</span>
+                  </div>
+                  <div class="stat-label">Elite Categories</div>
+                </div>
+              </div>
+
+              <!-- Stat Item 3 -->
+              <div class="stat-card">
+                <div class="stat-glow"></div>
+                <div class="stat-content">
+                  <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="24">0</span>
+                    <span class="stat-slash">/</span>
+                    <span class="stat-number-sub">7</span>
+                  </div>
+                  <div class="stat-label">Bespoke Support</div>
+                </div>
+              </div>
+
+              <!-- Stat Item 4 -->
+              <div class="stat-card">
+                <div class="stat-glow"></div>
+                <div class="stat-content">
+                  <div class="stat-number-wrapper">
+                    <span class="stat-number" data-target="100">0</span>
+                    <span class="stat-percent">%</span>
+                  </div>
+                  <div class="stat-label">Clean Cars</div>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 6: Contact & Booking Form Section -->
+    <section id="contact" class="contact-section">
+      <div class="container">
+        
+        <div class="contact-grid">
+          
+          <!-- Contact Info -->
+          <div class="contact-info-column animate-reveal-scroll" id="contact-info">
+            <span class="section-tag">RESERVATIONS</span>
+            <h2 class="section-title">Begin Your Journey</h2>
+            <p class="contact-description">
+              Our reservation team is standing by to curate your luxury travel itinerary. Connect with us directly or submit an inquiry to schedule your premium vehicle.
+            </p>
+
+            <a href="https://www.instagram.com/phoenix_travels24" target="_blank" rel="noopener noreferrer" class="instagram-contact-card">
+              <div class="instagram-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="url(#instagram-gradient)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <defs>
+                    <linearGradient id="instagram-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#FCAF45"/>
+                      <stop offset="40%" stop-color="#F77737"/>
+                      <stop offset="80%" stop-color="#E1306C"/>
+                      <stop offset="100%" stop-color="#C13584"/>
+                    </linearGradient>
+                  </defs>
+                  <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                </svg>
+              </div>
+              <div class="instagram-handle-wrapper">
+                <span class="instagram-label">Official Instagram Handle</span>
+                <span class="instagram-handle">@phoenix_travels24</span>
+              </div>
+              <div class="instagram-arrow">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </a>
+
+            <!-- Google Maps Location Card (Set 6 Upgrade) -->
+            <a href="https://maps.app.goo.gl/7tS7wddWYEEN7ZceA" target="_blank" rel="noopener noreferrer" class="maps-contact-card">
+              <div class="maps-icon-wrapper">
+                <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="url(#maps-gold-gradient)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <defs>
+                    <linearGradient id="maps-gold-gradient" x1="0%" y1="100%" x2="100%" y2="0%">
+                      <stop offset="0%" stop-color="#D4AF37"/>
+                      <stop offset="50%" stop-color="#E8C558"/>
+                      <stop offset="100%" stop-color="#8C7853"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div class="maps-details-wrapper">
+                <span class="maps-label">Establishment Location</span>
+                <span class="maps-title">Gandhinagar, GJ</span>
+              </div>
+              <div class="maps-arrow">
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </div>
+            </a>
+          </div>
+
+          <!-- Contact Form -->
+          <div class="contact-form-column animate-reveal-scroll" id="booking-form-container">
+            <div class="form-glass-container">
+              <h3 class="form-title">Luxury Inquiry Form</h3>
+              <p class="form-subtitle">Complete the fields below, and our concierge team will reach out within 15 minutes.</p>
+              
+              <form id="booking-form" class="booking-form">
+                
+                <div class="form-row">
+                  <div class="form-group floating-group">
+                    <input type="text" id="form-name" required placeholder=" " class="form-input">
+                    <label for="form-name" class="form-label">Full Name</label>
+                  </div>
+                  
+                  <div class="form-group floating-group">
+                    <input type="tel" id="form-phone" required placeholder=" " class="form-input" pattern="[0-9]{10}">
+                    <label for="form-phone" class="form-label">Phone Number (10 digits)</label>
+                  </div>
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group floating-group">
+                    <input type="date" id="form-date" required class="form-input custom-date-input">
+                    <label for="form-date" class="form-label">Pickup Date</label>
+                  </div>
+
+                  <div class="form-group custom-select-group">
+                    <select id="form-service" required class="form-select">
+                      <option value="" disabled selected hidden></option>
+                      <option value="Self Drive">Self Drive Rentals</option>
+                      <option value="Chauffeur Service">Chauffeur Service</option>
+                      <option value="Corporate Mobility">Corporate Mobility</option>
+                      <option value="Wedding Rentals">Wedding Rentals</option>
+                      <option value="One-Way Trip">One-Way Trip</option>
+                    </select>
+                    <label for="form-service" class="form-label select-label">Service Type</label>
+                    <div class="select-arrow"></div>
+                  </div>
+                </div>
+
+                <div class="form-group custom-select-group">
+                  <select id="form-vehicle" required class="form-select">
+                    <option value="" disabled selected hidden></option>
+                    <option value="Premium Sedans">Premium Sedans</option>
+                    <option value="Premium SUVs">Premium SUVs</option>
+                    <option value="7 Seaters">7 Seaters</option>
+                    <option value="Vintage Vehicles">Vintage Vehicles</option>
+                    <option value="Convertibles">Convertibles</option>
+                    <option value="Open Jeep">Open Jeep</option>
+                    <option value="Tempo Travellers">Tempo Travellers</option>
+                    <option value="5 Seater Mid Ranger">5 Seater Mid Ranger</option>
+                    <option value="Buses">Buses</option>
+                  </select>
+                  <label for="form-vehicle" class="form-label select-label">Choose Vehicle</label>
+                  <div class="select-arrow"></div>
+                  <span class="select-helper-text">Select vehicle category based on your travel need</span>
+                </div>
+
+                <div class="form-group floating-group">
+                  <textarea id="form-message" placeholder=" " class="form-input form-textarea"></textarea>
+                  <label for="form-message" class="form-label">Special Requests (Optional)</label>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-submit ripple-btn" id="submit-booking-btn">
+                  <span>Book Premium Ride</span>
+                </button>
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+      <div class="container footer-container">
+        
+        <div class="footer-top">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <img src="images/logo.png" alt="Phoenix Travels Logo" class="footer-logo-img" id="footer-logo-img">
+              <div class="logo-text">
+                <span class="logo-main">PHOENIX</span>
+                <span class="logo-sub">TRAVELS</span>
+              </div>
+            </div>
+            <p class="brand-bio">
+              Elevating premium mobility in Gandhinagar and across Gujarat with high-fidelity service, absolute vehicle cleanliness, and elite chauffeur support.
+            </p>
+          </div>
+
+          <div class="footer-links-column">
+            <h4>EXPLORE</h4>
+            <ul>
+              <li><a href="#hero">Home</a></li>
+              <li><a href="#fleet">Our Fleet</a></li>
+              <li><a href="#pricing">Pricing Programs</a></li>
+              <li><a href="#services">Bespoke Services</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-column">
+            <h4>SUPPORT</h4>
+            <ul>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#contact">Contact Concierge</a></li>
+              <li><a href="#">Terms &amp; Policies</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-links-column">
+            <h4>LOCATION</h4>
+            <address class="footer-address">
+              Pramukh Arcade, B-155<br>
+              Kudasan, Gandhinagar<br>
+              Gujarat 382419
+            </address>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="copyright">&copy; 2026 EXPLOREPLUS LLP. All rights reserved. Crafted for premium mobility.</p>
+          <p class="developer">Design: Premium Luxury Editorial</p>
+        </div>
+
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- Success Modal for Bookings -->
+  <div class="modal-overlay" id="booking-success-modal">
+    <div class="modal-card">
+      <div class="modal-icon-wrapper">
+        <svg viewBox="0 0 24 24" width="48" height="48" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+          <polyline points="22 4 12 14.01 9 11.01"></polyline>
+        </svg>
+      </div>
+      <h3 class="modal-title">Booking Request Received</h3>
+      <p class="modal-description">Thank you for choosing Phoenix Travels. Our luxury concierge desk has received your request and will contact you via phone within the next 15 minutes to finalize your itinerary.</p>
+      <button class="btn btn-primary modal-close-btn" id="modal-close-btn">Return to Website</button>
+    </div>
+  </div>
+
+  <!-- Fullscreen Carousel Modal (Set 6 Upgrade) -->
+  <div class="fullscreen-modal-overlay" id="fullscreen-carousel-modal">
+    <div class="fullscreen-modal-header">
+      <h3 class="fullscreen-modal-title" id="fullscreen-vehicle-title">Tata Harrier</h3>
+      <button class="fullscreen-close-btn" id="fullscreen-close-btn" aria-label="Close Fullscreen View">
+        <span>Back to Fleet</span>
+        <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+    
+    <div class="fullscreen-carousel-container">
+      <div class="fullscreen-carousel-track" id="fullscreen-carousel-track">
+        <!-- Dynamic slides loaded from script -->
+      </div>
+      
+      <button class="fullscreen-arrow prev-arrow" id="fullscreen-prev" aria-label="Previous image">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="15 18 9 12 15 6"></polyline></svg>
+      </button>
+      <button class="fullscreen-arrow next-arrow" id="fullscreen-next" aria-label="Next image">
+        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2.5" fill="none"><polyline points="9 18 15 12 9 6"></polyline></svg>
+      </button>
+    </div>
+    
+    <div class="fullscreen-carousel-indicators" id="fullscreen-indicators">
+      <!-- Dynamic dots loaded from script -->
+    </div>
+  </div>
+
+  <!-- WhatsApp Floating Action Button -->
+  <a href="https://wa.me/916354243498?text=Hello%20Phoenix%20Travels,%20I%20would%20like%20to%20inquire%20about%20booking%20a%20luxury%20car." class="whatsapp-float-btn" target="_blank" rel="noopener noreferrer" id="whatsapp-floating-cta" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.706 1.458h.008c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+    </svg>
+  </a>
+
+</body>
+</html>
